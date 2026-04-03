@@ -58,9 +58,9 @@ Antes de iniciar, certifique-se de ter instalado:
 - cd web && npm install
 
 2. Executar Testes de Backend (Unitários e Integração):
-# Navegar para a pasta de testes
+**Navegar para a pasta de testes**
 - cd DesafioTests/MinhasFinancas.Tests
-# Rodar testes específicos
+**Rodar testes específicos**
 - dotnet test DesafioTests/MinhasFinancas.Tests.UnitTests
 - dotnet test DesafioTests/MinhasFinancas.Tests.IntegrationTests
 
@@ -105,38 +105,38 @@ Durante o ciclo de testes, foram identificadas falhas de comportamento (Bugs) e 
 ## 7. Sugestões de Melhorias (Roadmap de QA)
 Com base na análise estática do código e nos impedimentos encontrados durante a execução dos testes, propõe-se o seguinte plano de melhoria:
 
-1. **Exposição Controlada da Camada de Host (API)**
+### 1. Exposição Controlada da Camada de Host (API)
 Melhoria: Configurar o atributo [assembly: InternalsVisibleTo] no projeto MinhasFinancas.API.
 Objetivo: Permitir que o projeto de testes acesse a classe Program (gerada por Top-Level Statements) sem comprometer o encapsulamento do código produtivo. Isso viabiliza o uso da WebApplicationFactory para testes de integração robustos.
 
-2. **Implementação de Validações "Shift-Left" no Frontend**
+### 2. Implementação de Validações "Shift-Left" no Frontend
 Melhoria: Introduzir validações de esquema e regras de negócio diretamente na camada de UI (React).
 Objetivo: Impedir que o usuário selecione categorias incompatíveis com o tipo de transação ou registre receitas para menores de idade antes da requisição chegar ao servidor. Isso reduz o tráfego desnecessário de rede e melhora a experiência do usuário (UX).
 
-3. **Padronização do Fluxo de Exceções**
+### 3. Padronização do Fluxo de Exceções
 Melhoria: Implementar um Middleware Global de Exceções na API seguindo o padrão RFC 7807 (Problem Details for HTTP APIs).
 Objetivo: Substituir erros genéricos por respostas estruturadas. Isso facilita o tratamento de erros no Frontend e permite que as asserções dos testes automatizados validem mensagens específicas de regra de negócio com precisão.
 
-4. **Higiene do Código e Política de "Clean Build"**
+### 4. Higiene do Código e Política de "Clean Build"
 Melhoria: Corrigir os avisos de compilação (Warnings) relacionados a documentação XML e chamadas assíncronas (ConfigureAwait).
 Objetivo: Garantir um processo de CI/CD mais limpo e profissional. A presença de warnings no log de build pode mascarar problemas reais de performance ou manutenibilidade e deve ser tratada como débito técnico.
 
 ## 8. Estratégia de Testes e Justificativa Técnica (Análise de QA)
 A estratégia de QA para o sistema MinhasFinancas foi desenhada seguindo os princípios da Pirâmide de Testes, priorizando a detecção precoce de falhas (Shift-Left) e a confiabilidade das regras de negócio críticas.
 
-**Foco nas Regras de Negócio (Critério: Entendimento do Escopo)**
+### Foco nas Regras de Negócio (Critério: Entendimento do Escopo)
 Os cenários foram priorizados com base no impacto direto na integridade do sistema:
 - **Validação de Maioridade (Crítica):** Implementação de testes unitários e E2E para garantir que menores de 18 anos não registrem receitas. A estratégia garante que, se essa validação for alterada no domínio, os testes falhem imediatamente.
 - **Consistência de Categorias:** Verificação de que categorias de "Despesa" não sejam vinculadas a transações de "Receita" (e vice-versa), prevenindo inconsistências em relatórios financeiros.
 - **Integridade e Fluxo de Caixa:** Validação de que o saldo é alterado corretamente conforme o tipo de transação e que a exclusão de uma "Pessoa" propaga corretamente para suas transações (Cascade Delete).
 
-**Estrutura Técnica e Ferramental**
+### Estrutura Técnica e Ferramental
 - **Testes Unitários (xUnit & FluentAssertions):** Focados na validação isolada da lógica de domínio (ex: método EhMaiorDeIdade). Oferecem feedback imediato e alta cobertura com baixo custo de execução.
 - **Testes de Integração (WebApplicationFactory):**
 *Nota de Investigação (IMP-01):* Identificou-se que a classe Program da API possui visibilidade internal. Os testes foram estruturados para demonstrar a cobertura de contratos da API, mas permanecem pendentes de execução plena até o ajuste de visibilidade (ex: InternalsVisibleTo).
 - **Testes End-to-End - E2E (Playwright & TypeScript):** Selecionado pela performance superior para simular a jornada real do usuário no Frontend (React), garantindo que as validações do Backend sejam refletidas corretamente na interface (UX).
 
-**Mentalidade Fail-Fast e Garantia de Falha**
+### Mentalidade Fail-Fast e Garantia de Falha
 Conforme solicitado nas instruções do processo, aplicou-se uma estratégia rigorosa de detecção:
 - **Asserts Explícitos:** Os testes validam o comportamento final esperado (estado do banco/UI) e não apenas o fluxo técnico de execução.
 - **Cenários Negativos:** Inclusão deliberada de testes de borda e entradas inválidas para assegurar que o sistema trate exceções de forma graciosa.
