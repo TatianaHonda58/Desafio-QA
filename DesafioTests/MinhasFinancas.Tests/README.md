@@ -1,6 +1,7 @@
 # Documentação de Estratégia de Testes
 
 **Autor:** Tatiana Mitiko Honda
+
 **Cargo:** Analista de Qualidade de Software (QA)
 
 ## 1. Objetivo
@@ -151,4 +152,10 @@ Para facilitar a avaliação, destaco abaixo como os critérios solicitados fora
 * **Boas Práticas:** Utilização de Clean Architecture nos testes, sugestão de padrão RFC 7807 para erros e uso de Clean Build (ausência de warnings).
 * **Organização do Repositório:** Estrutura modular com separação clara entre UnitTests, IntegrationTests e E2ETests, em conformidade com as regras de entrega (repositório contendo exclusivamente código de teste e documentação, sem o código-fonte da aplicação).
 * **Extras:** Documentação detalhada de impedimentos técnicos e sugestões de melhoria (Roadmap de QA) que vão além da simples execução de testes.
+
+
+### Contatos:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tatiana-honda)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TatianaHonda58/Perfil_TatianaHonda58)
+
   
