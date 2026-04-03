@@ -1,0 +1,16 @@
+{
+  "name": "e2etests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "E2E Tests for MinhasFinancas",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.59.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}

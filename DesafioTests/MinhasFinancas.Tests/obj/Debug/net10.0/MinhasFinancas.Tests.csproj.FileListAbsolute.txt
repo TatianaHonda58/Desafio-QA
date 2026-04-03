@@ -1,0 +1,8 @@
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_MinhasFinancas.Tests
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\bin\Debug\net10.0\CoverletSourceRootsMapping_MinhasFinancas.Tests
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\obj\Debug\net10.0\MinhasFinancas.Tests.csproj.AssemblyReference.cache
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\obj\Debug\net10.0\MvcTestingAppManifest.json
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\obj\Debug\net10.0\MinhasFinancas.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\obj\Debug\net10.0\MinhasFinancas.Tests.AssemblyInfoInputs.cache
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\obj\Debug\net10.0\MinhasFinancas.Tests.AssemblyInfo.cs
+C:\Users\tatia\Downloads\ExameDesenvolvedorDeTestes\DesafioTests\MinhasFinancas.Tests\obj\Debug\net10.0\MinhasFinancas.Tests.csproj.CoreCompileInputs.cache
