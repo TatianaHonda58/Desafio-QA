@@ -53,18 +53,20 @@ Antes de iniciar, certifique-se de ter instalado:
 4.  Docker (opcional, caso utilize para rodar o ambiente isolado).
 
 ### Execução (Passo a Passo)
-1. Restaurar Dependências:
+**1. Restaurar Dependências:**
 - dotnet restore
 - cd web && npm install
 
-2. Executar Testes de Backend (Unitários e Integração):
-**Navegar para a pasta de testes**
+**2. Executar Testes de Backend (Unitários e Integração):**
+
+Navegar para a pasta de testes
 - cd DesafioTests/MinhasFinancas.Tests
-**Rodar testes específicos**
+
+Rodar testes específicos
 - dotnet test DesafioTests/MinhasFinancas.Tests.UnitTests
 - dotnet test DesafioTests/MinhasFinancas.Tests.IntegrationTests
 
-3. Executar Testes E2E (Interface):
+**3. Executar Testes E2E (Interface):**
 - cd DesafioTests/MinhasFinancas.Tests/E2ETests
 - npx playwright install
 - npx playwright test
